@@ -1,0 +1,20 @@
+{
+  "name": "js-course",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interactive CLI trainer for JavaScript/TypeScript course students",
+  "scripts": {
+    "course": "node src/cli.js",
+    "test": "npm run test:module1",
+    "test:module1": "node --test solutions/module-1/tests/hello-world.test.js solutions/module-1/tests/fizzbuzz.test.js solutions/module-1/tests/palindrome.test.js solutions/module-1/tests/frequency-counter.test.js solutions/module-1/tests/bubble-sort.test.js solutions/module-1/tests/selection-sort.test.js",
+    "test:module1:hello-world": "node --test solutions/module-1/tests/hello-world.test.js",
+    "test:module1:fizzbuzz": "node --test solutions/module-1/tests/fizzbuzz.test.js",
+    "test:module1:palindrome": "node --test solutions/module-1/tests/palindrome.test.js",
+    "test:module1:frequency-counter": "node --test solutions/module-1/tests/frequency-counter.test.js",
+    "test:module1:bubble-sort": "node --test solutions/module-1/tests/bubble-sort.test.js",
+    "test:module1:selection-sort": "node --test solutions/module-1/tests/selection-sort.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
